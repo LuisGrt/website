@@ -1,0 +1,7 @@
+.footer { position: relative; margin-top: 1.5rem; text-align: center; font-weight: 500; font-size: 85%; padding: 1em 0; color: #c1cad2; }
+.footer p { margin: 0; }
+.footer p:last-child { margin-bottom: 1rem; }
+
+@media (max-width: 768px) { .footer { font-size: 80%; } }
+@media (max-width: 576px) { .footer { font-size: 75%; } }
+@media (max-width: 480px) { .footer { font-size: 70%; } }

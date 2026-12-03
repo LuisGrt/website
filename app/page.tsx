@@ -1,33 +1,15 @@
-import { HeroMotion } from "./hero-motion";
+import { HomeHero } from "./_components/home-hero/home-hero";
+import { SiteFooter } from "./_components/site-footer";
+import { SiteHeader } from "./_components/site-header";
 
 export default function Home() {
-  const year = new Date().getUTCFullYear();
   return (
     <>
-      <header className="site-header">
-        <nav className="nav-container" aria-label="Main">
-          <a className="site-brand" href="/" title="Go home">Luis Germán</a>
-          <ul className="nav-items">
-            <li><a href="#home" aria-current="page">Home</a></li>
-            <li>About</li>
-            <li>Skills</li>
-            <li>Portfolio</li>
-          </ul>
-        </nav>
-      </header>
+      <SiteHeader />
       <main>
-        <section className="hero" id="home" aria-labelledby="hero-title">
-          <div className="hero-content">
-            <h1 id="hero-title">Software Developer</h1>
-            <HeroMotion />
-          </div>
-        </section>
+        <HomeHero />
       </main>
-      <footer className="site-footer">
-        <p>Copyright © {year} Luis Germán</p>
-        <p>Software Developer</p>
-      </footer>
+      <SiteFooter />
     </>
   );
 }
-
