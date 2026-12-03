@@ -1,9 +1,0 @@
-{
-  "extends": [
-    "eslint:recommended",
-    "next"
-  ],
-  "rules": {
-    "semi": "error"
-  }
-}

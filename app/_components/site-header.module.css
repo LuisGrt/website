@@ -1,0 +1,11 @@
+.header { position: fixed; inset: 0 0 auto; z-index: 3; padding-block: .5rem; }
+.navContainer { display: flex; align-items: center; justify-content: space-between; max-width: 1320px; margin-inline: auto; padding-inline: .75rem; }
+.brand { color: inherit; margin-inline: .2em 1rem; padding-block: .3125rem; font-size: 1.25rem; font-weight: 500; text-decoration: none; }
+.navItems { display: flex; align-items: center; gap: clamp(1.5rem, 3.25vw, 3rem); color: #a2b3cc; margin: 0 1.2rem 0 0; padding: 1.45rem 0; list-style: none; font-size: 1.2rem; }
+.navItems a { color: #fff; text-decoration: none; }
+
+@media (max-width: 1399px) { .navContainer { max-width: 1140px; } }
+@media (max-width: 1200px) { .navContainer { max-width: 960px; } }
+@media (max-width: 992px) { .navContainer { max-width: 720px; } }
+@media (max-width: 767.98px) { .navItems { display: none; } .navContainer { justify-content: center; } }
+@media (max-width: 768px) { .navContainer { max-width: 540px; } }
